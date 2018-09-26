@@ -10,9 +10,9 @@ Use Cases
 Planned Enhancements (unordered)
 --------------------
 
-Error handling
-Proactive reporting (planned, not just completed tasks)
-Additional info on report (tags, due date, etc)
+* Error handling
+* Proactive reporting (planned, not just completed tasks)
+* Additional info on report (tags, due date, etc)
 
 Send me your ideas for additional items and I will consider if it also meets my needs. 
 
