@@ -6,7 +6,7 @@
 * Sunday - Fixed the fence
 * Sunday - Wash the car
 * Saturday - Clean the garage
-	* Added to shelves to the wall
+	* Added two shelves to the wall
 
 **Lawn Chores**:
 * Friday - Mow the lawn
