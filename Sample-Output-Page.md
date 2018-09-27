@@ -13,4 +13,4 @@
 	* Fixed issues i909 and i907
 
 
-Produced by Things Status Reporter v0.1.1 on 9/26/18
+Produced by Things Status Reporter v0.1.2 on 9/26/18
